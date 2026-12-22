@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T20:24:43.286061+00:00",
+  "updated_at": "2026-12-22T20:31:04.376508+00:00",
   "services": [
     {
       "name": "F\u00f3rum",
@@ -76,7 +76,7 @@
       "url": "https://thunderatz.org/",
       "status": "up",
       "uptime_30d": 100.0,
-      "real_days": 343,
+      "real_days": 344,
       "daily_history": [
         100.0,
         100.0,
